@@ -150,7 +150,7 @@ def main():
              ha="right", fontsize=7.5, color=MUTED)
     fig.tight_layout(rect=(0, 0.02, 1, 0.95))
     fig.savefig(os.path.join(ASSETS, "concept_iterations.png"), dpi=160,
-                facecolor=SURFACE)
+                facecolor=SURFACE, bbox_inches="tight", pad_inches=0.25)
     plt.close(fig)
     print(f"[out] winner: variant {results[best][0]} "
           f"(axis {results[best][1]} deg)")
