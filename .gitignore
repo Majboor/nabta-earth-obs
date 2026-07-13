@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.tif
+*.tiff
+# cached JSON (data/) and generated PNGs (assets/) are intentionally committed

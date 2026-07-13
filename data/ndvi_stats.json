@@ -1,0 +1,7 @@
+{
+  "scene": "S2B_40RCN_20260711_0_L2A",
+  "date": "2026-07-11",
+  "park_mean_ndvi": 0.13,
+  "surround_mean_ndvi": 0.099,
+  "park_frac_ndvi_gt_0.3": 0.1
+}

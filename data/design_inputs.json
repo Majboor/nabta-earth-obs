@@ -1,0 +1,40 @@
+{
+  "site": {
+    "lat": 25.163543,
+    "lon": 55.230825,
+    "name": "Al Safa 2 Park, Dubai"
+  },
+  "sun_jun21_15h": {
+    "azimuth_deg": 275.9,
+    "elevation_deg": 53.8
+  },
+  "prevailing_wind": {
+    "from_deg": 297.0,
+    "compass": "WNW",
+    "speed_ms": 3.52
+  },
+  "extreme_months": [
+    "MAR",
+    "APR",
+    "MAY",
+    "JUN",
+    "JUL",
+    "AUG",
+    "SEP",
+    "OCT"
+  ],
+  "tmax_by_month": {
+    "JAN": 27.93,
+    "FEB": 32.62,
+    "MAR": 35.42,
+    "APR": 38.55,
+    "MAY": 40.55,
+    "JUN": 43.7,
+    "JUL": 44.58,
+    "AUG": 44.34,
+    "SEP": 42.4,
+    "OCT": 38.27,
+    "NOV": 34.68,
+    "DEC": 31.3
+  }
+}
